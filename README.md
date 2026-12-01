@@ -104,7 +104,7 @@ jupyter lab
 2. The dataset should contain:
    - `train/` — 12 categories of dance image folders
    - `test/` — 12 categories of dance image folders
-Note. Some leaked data are listed in the duplicate_data folder, which can be deleted when using the dance12 dataset.
+*Note*: Some leaked data are listed in the duplicate_data folder, which can be deleted when using the dance12 dataset.
 
 ## License
 
